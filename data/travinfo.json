@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-28T12:59:43.787Z",
+ "opdateret": "2026-11-29T13:24:57.657Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 233,
+   "starter": 234,
    "sejre": 36,
    "toer": 33,
    "treer": 27,
    "procent": 15,
-   "praemier": 1665658
+   "praemier": 1668658
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 500,
+   "starter": 502,
    "sejre": 74,
    "toer": 72,
    "treer": 69,
    "procent": 15,
-   "praemier": 2554248
+   "praemier": 2558248
   },
   {
    "aar": 2025,
@@ -122,9 +122,9 @@
    "foedt": "2021-03-29",
    "far": "Walner (CA)",
    "mor": "Nashville Lindy (US)",
-   "starter": 40,
+   "starter": 41,
    "placeringer": "5-7-8",
-   "praemier": 1336598,
+   "praemier": 1339598,
    "rekord": "10,1ak 11,8am *10,0aak"
   },
   {
@@ -480,6 +480,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838452-661121",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 661121,
+   "hest": "Duke Of Walner (US)",
+   "placering": "5",
+   "tid": "15,3a",
+   "distance": 2140,
+   "praemie": 3000
+  },
   {
    "id": "838448-659082",
    "dato": "2026-11-28",
@@ -4237,14 +4249,5 @@
    "praemie": 3000
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 661121,
-   "hest": "Duke Of Walner (US)",
-   "kusk": "Jeppe Juel"
-  }
- ]
+ "kommende": []
 }
