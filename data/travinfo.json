@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-30T15:27:51.968Z",
+ "opdateret": "2026-12-01T22:39:04.071Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 234,
+   "starter": 235,
    "sejre": 36,
-   "toer": 33,
+   "toer": 34,
    "treer": 27,
    "procent": 15,
-   "praemier": 1668658
+   "praemier": 1689189
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 502,
+   "starter": 507,
    "sejre": 74,
-   "toer": 72,
+   "toer": 74,
    "treer": 69,
    "procent": 15,
-   "praemier": 2558248
+   "praemier": 2583779
   },
   {
    "aar": 2025,
@@ -148,9 +148,9 @@
    "foedt": "2021-01-29",
    "far": "Readly Express (SE)",
    "mor": "Tuatara Jet (IT)",
-   "starter": 26,
-   "placeringer": "11-4-0",
-   "praemier": 914718,
+   "starter": 27,
+   "placeringer": "11-5-0",
+   "praemier": 935249,
    "rekord": "*10,7ak 15,4am"
   },
   {
@@ -551,6 +551,18 @@
    "tid": "20,4a",
    "distance": 1800,
    "praemie": 10000
+  },
+  {
+   "id": "838556-657609",
+   "dato": "2026-11-25",
+   "bane": "Åb",
+   "loeb": 8,
+   "hestId": 657609,
+   "hest": "Fly Equos Jet (IT)",
+   "placering": "2",
+   "tid": "11,5a",
+   "distance": 1640,
+   "praemie": 20531
   },
   {
    "id": "838421-656484",
@@ -4249,5 +4261,30 @@
    "praemie": 3000
   }
  ],
- "kommende": []
+ "kommende": [
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 1,
+   "hestId": 656915,
+   "hest": "Montana Wynn",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 656366,
+   "hest": "Mikado",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 5,
+   "hestId": 648945,
+   "hest": "Ibrahim",
+   "kusk": "Jeppe Juel"
+  }
+ ]
 }
