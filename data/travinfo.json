@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-04T05:13:53.798Z",
+ "opdateret": "2026-12-05T13:20:56.779Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 507,
-   "sejre": 74,
-   "toer": 74,
-   "treer": 69,
+   "starter": 511,
+   "sejre": 75,
+   "toer": 75,
+   "treer": 70,
    "procent": 15,
-   "praemier": 2583779
+   "praemier": 2604779
   },
   {
    "aar": 2025,
@@ -4284,6 +4284,46 @@
    "loeb": 5,
    "hestId": 648945,
    "hest": "Ibrahim",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 1,
+   "hestId": 656355,
+   "hest": "Malibu",
+   "kusk": "Ruben Kristensen"
+  },
+  {
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 4,
+   "hestId": 660179,
+   "hest": "Grantorino Font (IT)",
+   "kusk": "Anna Erixon"
+  },
+  {
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 5,
+   "hestId": 656484,
+   "hest": "Messi Hill",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 7,
+   "hestId": 654328,
+   "hest": "Leonora By Hans",
+   "kusk": "Ruben Kristensen"
+  },
+  {
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 9,
+   "hestId": 651874,
+   "hest": "Klinton",
    "kusk": "Jeppe Juel"
   }
  ]
