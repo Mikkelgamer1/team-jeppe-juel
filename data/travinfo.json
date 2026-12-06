@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-05T13:20:56.779Z",
+ "opdateret": "2026-12-06T13:30:11.384Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 235,
+   "starter": 238,
    "sejre": 36,
    "toer": 34,
-   "treer": 27,
+   "treer": 28,
    "procent": 15,
-   "praemier": 1689189
+   "praemier": 1697189
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 511,
-   "sejre": 75,
+   "starter": 519,
+   "sejre": 76,
    "toer": 75,
-   "treer": 70,
+   "treer": 73,
    "procent": 15,
-   "praemier": 2604779
+   "praemier": 2634279
   },
   {
    "aar": 2025,
@@ -187,9 +187,9 @@
    "foedt": "2020-04-15",
    "far": "Raja Mirchi (SE)",
    "mor": "Sidney",
-   "starter": 58,
+   "starter": 59,
    "placeringer": "6-13-7",
-   "praemier": 315053,
+   "praemier": 317553,
    "rekord": "16,9k 14,0m 22,2l 13,3ak 12,9am"
   },
   {
@@ -343,9 +343,9 @@
    "foedt": "2023-04-11",
    "far": "Great Challenger (US)",
    "mor": "Shine Bright (DE)",
-   "starter": 4,
-   "placeringer": "0-2-0",
-   "praemier": 15750,
+   "starter": 5,
+   "placeringer": "0-2-1",
+   "praemier": 19250,
    "rekord": "17,2ak 17,9am"
   },
   {
@@ -369,10 +369,10 @@
    "foedt": "2023-06-29",
    "far": "Face Time Bourbon (FR)",
    "mor": "Casual Rain (SE)",
-   "starter": 3,
+   "starter": 4,
    "placeringer": "1-1-0",
-   "praemier": 15000,
-   "rekord": "*20,4ak 17,8am"
+   "praemier": 17000,
+   "rekord": "21,0k *20,4ak 17,8am"
   },
   {
    "id": 649346,
@@ -480,6 +480,42 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838578-648945",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 5,
+   "hestId": 648945,
+   "hest": "Ibrahim",
+   "placering": "4",
+   "tid": "16,2a",
+   "distance": 1800,
+   "praemie": 2500
+  },
+  {
+   "id": "838566-656366",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 656366,
+   "hest": "Mikado",
+   "placering": "3",
+   "tid": "17,2a",
+   "distance": 1800,
+   "praemie": 3500
+  },
+  {
+   "id": "838557-656915",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 1,
+   "hestId": 656915,
+   "hest": "Montana Wynn",
+   "placering": "5",
+   "tid": "21,0",
+   "distance": 1820,
+   "praemie": 2000
+  },
   {
    "id": "838452-661121",
    "dato": "2026-11-28",
@@ -4262,30 +4298,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 1,
-   "hestId": 656915,
-   "hest": "Montana Wynn",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 656366,
-   "hest": "Mikado",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 5,
-   "hestId": 648945,
-   "hest": "Ibrahim",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2026-12-09",
    "bane": "Jæ",
