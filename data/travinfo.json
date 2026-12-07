@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-06T13:30:11.384Z",
+ "opdateret": "2026-12-07T15:21:42.224Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 519,
+   "starter": 520,
    "sejre": 76,
-   "toer": 75,
+   "toer": 76,
    "treer": 73,
    "procent": 15,
-   "praemier": 2634279
+   "praemier": 2639279
   },
   {
    "aar": 2025,
@@ -4336,6 +4336,14 @@
    "loeb": 9,
    "hestId": 651874,
    "hest": "Klinton",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 5,
+   "hestId": 659500,
+   "hest": "Invisible Sun (SE)",
    "kusk": "Jeppe Juel"
   }
  ]
