@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-07T15:21:42.224Z",
+ "opdateret": "2026-12-08T15:30:13.268Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 238,
+   "starter": 239,
    "sejre": 36,
    "toer": 34,
    "treer": 28,
    "procent": 15,
-   "praemier": 1697189
+   "praemier": 1700625
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 520,
+   "starter": 521,
    "sejre": 76,
    "toer": 76,
    "treer": 73,
    "procent": 15,
-   "praemier": 2639279
+   "praemier": 2642715
   },
   {
    "aar": 2025,
@@ -109,9 +109,9 @@
    "foedt": "2020-04-28",
    "far": "Hans Hazelaar (DE)",
    "mor": "Hinde Hazelaar (DE)",
-   "starter": 33,
+   "starter": 34,
    "placeringer": "10-7-7",
-   "praemier": 874510,
+   "praemier": 877946,
    "rekord": "10,8ak 11,1am 14,8al"
   },
   {
@@ -480,6 +480,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838635-657587",
+   "dato": "2026-12-07",
+   "bane": "Vc",
+   "loeb": 8,
+   "hestId": 657587,
+   "hest": "Daniel Hazelaar (DE)",
+   "placering": "7",
+   "tid": "11,8a",
+   "distance": 2100,
+   "praemie": 3436
+  },
   {
    "id": "838578-648945",
    "dato": "2026-12-05",
@@ -4336,6 +4348,30 @@
    "loeb": 9,
    "hestId": 651874,
    "hest": "Klinton",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-10",
+   "bane": "Åb",
+   "loeb": 1,
+   "hestId": 658654,
+   "hest": "Nilsson",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-10",
+   "bane": "Åb",
+   "loeb": 5,
+   "hestId": 648049,
+   "hest": "Here's Johnny",
+   "kusk": "Bo Falsig"
+  },
+  {
+   "dato": "2026-12-10",
+   "bane": "Åb",
+   "loeb": 9,
+   "hestId": 654092,
+   "hest": "Leo Wynn",
    "kusk": "Jeppe Juel"
   },
   {
