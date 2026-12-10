@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-09T17:55:35.919Z",
+ "opdateret": "2026-12-10T19:42:09.286Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 239,
+   "starter": 244,
    "sejre": 36,
-   "toer": 34,
-   "treer": 28,
+   "toer": 35,
+   "treer": 29,
    "procent": 15,
-   "praemier": 1700625
+   "praemier": 1736555
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 521,
+   "starter": 523,
    "sejre": 76,
-   "toer": 76,
+   "toer": 77,
    "treer": 73,
    "procent": 15,
-   "praemier": 2642715
+   "praemier": 2664957
   },
   {
    "aar": 2025,
@@ -161,9 +161,9 @@
    "foedt": "2022-05-09",
    "far": "Every Time Bourbon (FR)",
    "mor": "Regalia (US)",
-   "starter": 27,
+   "starter": 28,
    "placeringer": "6-3-3",
-   "praemier": 215704,
+   "praemier": 216731,
    "rekord": "15,8m 17,5l 13,4ak 13,9am"
   },
   {
@@ -226,9 +226,9 @@
    "foedt": "2021-06-14",
    "far": "Varenne (IT)",
    "mor": "Boulevard (NO)",
-   "starter": 32,
+   "starter": 33,
    "placeringer": "7-4-6",
-   "praemier": 491849,
+   "praemier": 493560,
    "rekord": "*15,6k *16,4m *11,4ak 11,1am 13,9al"
   },
   {
@@ -252,9 +252,9 @@
    "foedt": "2022-05-26",
    "far": "Googoo Gaagaa (US)",
    "mor": "Wannabe",
-   "starter": 21,
-   "placeringer": "5-4-4",
-   "praemier": 285532,
+   "starter": 22,
+   "placeringer": "5-4-5",
+   "praemier": 297166,
    "rekord": "13,0m 14,2ak 13,0am"
   },
   {
@@ -304,9 +304,9 @@
    "foedt": "2023-04-22",
    "far": "Raja Mirchi (SE)",
    "mor": "Treasure Island (SE)",
-   "starter": 2,
+   "starter": 3,
    "placeringer": "0-1-1",
-   "praemier": 11000,
+   "praemier": 12027,
    "rekord": "19,1m 16,6am"
   },
   {
@@ -330,9 +330,9 @@
    "foedt": "2023-04-15",
    "far": "Calgary Games (SE)",
    "mor": "Echo Hill",
-   "starter": 8,
-   "placeringer": "1-1-2",
-   "praemier": 109531,
+   "starter": 9,
+   "placeringer": "1-2-2",
+   "praemier": 130062,
    "rekord": "16,7ak 14,7am"
   },
   {
@@ -480,6 +480,66 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838611-651874",
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 9,
+   "hestId": 651874,
+   "hest": "Klinton",
+   "placering": "0",
+   "tid": "13,1a",
+   "distance": 1640,
+   "praemie": 1711
+  },
+  {
+   "id": "838609-654328",
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 7,
+   "hestId": 654328,
+   "hest": "Leonora By Hans",
+   "placering": "3",
+   "tid": "14,9a",
+   "distance": 2140,
+   "praemie": 11634
+  },
+  {
+   "id": "838608-656484",
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 5,
+   "hestId": 656484,
+   "hest": "Messi Hill",
+   "placering": "2",
+   "tid": "15,2a",
+   "distance": 2140,
+   "praemie": 20531
+  },
+  {
+   "id": "838607-660179",
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 4,
+   "hestId": 660179,
+   "hest": "Grantorino Font (IT)",
+   "placering": "d",
+   "tid": "g",
+   "distance": 2160,
+   "praemie": 1027
+  },
+  {
+   "id": "838606-656355",
+   "dato": "2026-12-09",
+   "bane": "Jæ",
+   "loeb": 1,
+   "hestId": 656355,
+   "hest": "Malibu",
+   "placering": "0",
+   "tid": "opgg",
+   "distance": 2140,
+   "praemie": 1027
+  },
   {
    "id": "838635-657587",
    "dato": "2026-12-07",
@@ -4310,46 +4370,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-09",
-   "bane": "Jæ",
-   "loeb": 1,
-   "hestId": 656355,
-   "hest": "Malibu",
-   "kusk": "Ruben Kristensen"
-  },
-  {
-   "dato": "2026-12-09",
-   "bane": "Jæ",
-   "loeb": 4,
-   "hestId": 660179,
-   "hest": "Grantorino Font (IT)",
-   "kusk": "Anna Erixon"
-  },
-  {
-   "dato": "2026-12-09",
-   "bane": "Jæ",
-   "loeb": 5,
-   "hestId": 656484,
-   "hest": "Messi Hill",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-09",
-   "bane": "Jæ",
-   "loeb": 7,
-   "hestId": 654328,
-   "hest": "Leonora By Hans",
-   "kusk": "Ruben Kristensen"
-  },
-  {
-   "dato": "2026-12-09",
-   "bane": "Jæ",
-   "loeb": 9,
-   "hestId": 651874,
-   "hest": "Klinton",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2026-12-10",
    "bane": "Åb",
