@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-13T19:05:51.183Z",
+ "opdateret": "2026-12-14T20:53:27.591Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -4417,5 +4417,14 @@
    "praemie": 3000
   }
  ],
- "kommende": []
+ "kommende": [
+  {
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 649572,
+   "hest": "J J",
+   "kusk": "Jeppe Juel"
+  }
+ ]
 }
