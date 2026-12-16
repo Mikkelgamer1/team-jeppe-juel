@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-14T20:53:27.591Z",
+ "opdateret": "2026-12-16T00:23:07.270Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -4425,6 +4425,14 @@
    "hestId": 649572,
    "hest": "J J",
    "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 8,
+   "hestId": 661121,
+   "hest": "Duke Of Walner (US)",
+   "kusk": "Marie S. Andersen"
   }
  ]
 }
