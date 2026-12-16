@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-16T00:23:07.270Z",
+ "opdateret": "2026-12-16T15:24:17.044Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -829,18 +829,6 @@
    "praemie": 4380
   },
   {
-   "id": "838283-661121",
-   "dato": "2026-11-15",
-   "bane": "Ny",
-   "loeb": 10,
-   "hestId": 661121,
-   "hest": "Duke Of Walner (US)",
-   "placering": "3",
-   "tid": "16,4a",
-   "distance": 2140,
-   "praemie": 4000
-  },
-  {
    "id": "838283-657609",
    "dato": "2026-11-15",
    "bane": "Ny",
@@ -851,6 +839,18 @@
    "tid": "15,4a",
    "distance": 2140,
    "praemie": 8500
+  },
+  {
+   "id": "838283-661121",
+   "dato": "2026-11-15",
+   "bane": "Ny",
+   "loeb": 10,
+   "hestId": 661121,
+   "hest": "Duke Of Walner (US)",
+   "placering": "3",
+   "tid": "16,4a",
+   "distance": 2140,
+   "praemie": 4000
   },
   {
    "id": "838216-648945",
@@ -889,18 +889,6 @@
    "praemie": 0
   },
   {
-   "id": "838149-661121",
-   "dato": "2026-11-08",
-   "bane": "Ch",
-   "loeb": 9,
-   "hestId": 661121,
-   "hest": "Duke Of Walner (US)",
-   "placering": "0",
-   "tid": "11,6a",
-   "distance": 1600,
-   "praemie": 0
-  },
-  {
    "id": "838149-657587",
    "dato": "2026-11-08",
    "bane": "Ch",
@@ -911,6 +899,18 @@
    "tid": "11,0a",
    "distance": 1600,
    "praemie": 11250
+  },
+  {
+   "id": "838149-661121",
+   "dato": "2026-11-08",
+   "bane": "Ch",
+   "loeb": 9,
+   "hestId": 661121,
+   "hest": "Duke Of Walner (US)",
+   "placering": "0",
+   "tid": "11,6a",
+   "distance": 1600,
+   "praemie": 0
   },
   {
    "id": "838153-651874",
@@ -2089,18 +2089,6 @@
    "praemie": 24000
   },
   {
-   "id": "835566-654328",
-   "dato": "2026-06-20",
-   "bane": "År",
-   "loeb": 5,
-   "hestId": 654328,
-   "hest": "Leonora By Hans",
-   "placering": "5",
-   "tid": "15,4ag",
-   "distance": 1800,
-   "praemie": 15000
-  },
-  {
    "id": "835566-654336",
    "dato": "2026-06-20",
    "bane": "År",
@@ -2111,6 +2099,18 @@
    "tid": "15,2a",
    "distance": 1800,
    "praemie": 22000
+  },
+  {
+   "id": "835566-654328",
+   "dato": "2026-06-20",
+   "bane": "År",
+   "loeb": 5,
+   "hestId": 654328,
+   "hest": "Leonora By Hans",
+   "placering": "5",
+   "tid": "15,4ag",
+   "distance": 1800,
+   "praemie": 15000
   },
   {
    "id": "835580-653953",
@@ -2329,18 +2329,6 @@
    "praemie": 5000
   },
   {
-   "id": "835263-653365",
-   "dato": "2026-06-04",
-   "bane": "År",
-   "loeb": 2,
-   "hestId": 653365,
-   "hest": "Lucky Love",
-   "placering": "3",
-   "tid": "18,0a",
-   "distance": 2360,
-   "praemie": 5000
-  },
-  {
    "id": "835263-653953",
    "dato": "2026-06-04",
    "bane": "År",
@@ -2351,6 +2339,18 @@
    "tid": "g7a",
    "distance": 2360,
    "praemie": 0
+  },
+  {
+   "id": "835263-653365",
+   "dato": "2026-06-04",
+   "bane": "År",
+   "loeb": 2,
+   "hestId": 653365,
+   "hest": "Lucky Love",
+   "placering": "3",
+   "tid": "18,0a",
+   "distance": 2360,
+   "praemie": 5000
   },
   {
    "id": "835253-654328",
@@ -2749,18 +2749,6 @@
    "praemie": 900
   },
   {
-   "id": "834357-649346",
-   "dato": "2026-04-26",
-   "bane": "Sk",
-   "loeb": 9,
-   "hestId": 649346,
-   "hest": "Moses Di Quattro (SE)",
-   "placering": "0",
-   "tid": "12,9a",
-   "distance": 1600,
-   "praemie": 0
-  },
-  {
    "id": "834357-648049",
    "dato": "2026-04-26",
    "bane": "Sk",
@@ -2771,6 +2759,18 @@
    "tid": "12,1a",
    "distance": 1600,
    "praemie": 10000
+  },
+  {
+   "id": "834357-649346",
+   "dato": "2026-04-26",
+   "bane": "Sk",
+   "loeb": 9,
+   "hestId": 649346,
+   "hest": "Moses Di Quattro (SE)",
+   "placering": "0",
+   "tid": "12,9a",
+   "distance": 1600,
+   "praemie": 0
   },
   {
    "id": "834359-651874",
@@ -3373,18 +3373,6 @@
    "praemie": 13688
   },
   {
-   "id": "833274-649346",
-   "dato": "2026-02-05",
-   "bane": "Åb",
-   "loeb": 4,
-   "hestId": 649346,
-   "hest": "Moses Di Quattro (SE)",
-   "placering": "4",
-   "tid": "14,0a",
-   "distance": 2140,
-   "praemie": 5133
-  },
-  {
    "id": "833274-651874",
    "dato": "2026-02-05",
    "bane": "Åb",
@@ -3395,6 +3383,18 @@
    "tid": "14,4a",
    "distance": 2140,
    "praemie": 1027
+  },
+  {
+   "id": "833274-649346",
+   "dato": "2026-02-05",
+   "bane": "Åb",
+   "loeb": 4,
+   "hestId": 649346,
+   "hest": "Moses Di Quattro (SE)",
+   "placering": "4",
+   "tid": "14,0a",
+   "distance": 2140,
+   "praemie": 5133
   },
   {
    "id": "833273-648945",
