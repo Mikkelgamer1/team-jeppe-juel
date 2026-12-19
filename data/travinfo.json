@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-17T10:58:21.081Z",
+ "opdateret": "2026-12-19T10:02:50.480Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 248,
+   "starter": 249,
    "sejre": 36,
    "toer": 35,
-   "treer": 29,
-   "procent": 15,
-   "praemier": 1751187
+   "treer": 30,
+   "procent": 14,
+   "praemier": 1754687
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 528,
-   "sejre": 76,
+   "starter": 532,
+   "sejre": 77,
    "toer": 77,
-   "treer": 73,
+   "treer": 75,
    "procent": 14,
-   "praemier": 2675893
+   "praemier": 2695393
   },
   {
    "aar": 2025,
@@ -167,19 +167,6 @@
    "rekord": "15,8m 17,5l 13,4ak 13,9am"
   },
   {
-   "id": 648049,
-   "navn": "Here's Johnny",
-   "alder": 7,
-   "koen": "Vallak",
-   "foedt": "2019-05-24",
-   "far": "Farifant (IT)",
-   "mor": "Need You (SE)",
-   "starter": 56,
-   "placeringer": "10-12-8",
-   "praemier": 305066,
-   "rekord": "13,5m 15,8l 12,1ak 13,0am"
-  },
-  {
    "id": 648945,
    "navn": "Ibrahim",
    "alder": 6,
@@ -213,9 +200,9 @@
    "foedt": "2020-06-28",
    "far": "Orlando Vici (FR)",
    "mor": "Treasure Island (SE)",
-   "starter": 44,
-   "placeringer": "3-9-6",
-   "praemier": 388300,
+   "starter": 45,
+   "placeringer": "3-9-7",
+   "praemier": 391800,
    "rekord": "*14,4m 16,0l 14,5ak 13,5am 14,8al"
   },
   {
@@ -480,6 +467,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838675-649572",
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 649572,
+   "hest": "J J",
+   "placering": "3",
+   "tid": "17,0",
+   "distance": 2160,
+   "praemie": 3500
+  },
   {
    "id": "838624-659500",
    "dato": "2026-12-11",
@@ -4419,14 +4418,6 @@
  ],
  "kommende": [
   {
-   "dato": "2026-12-18",
-   "bane": "Ål",
-   "loeb": 5,
-   "hestId": 649572,
-   "hest": "J J",
-   "kusk": "Jeppe Juel"
-  },
-  {
    "dato": "2026-12-20",
    "bane": "Ch",
    "loeb": 8,
@@ -4448,6 +4439,22 @@
    "loeb": 9,
    "hestId": 653365,
    "hest": "Lucky Love",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 659082,
+   "hest": "Noon D'atout",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 649346,
+   "hest": "Moses Di Quattro (SE)",
    "kusk": "Jeppe Juel"
   }
  ]
