@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-21T11:49:58.272Z",
+ "opdateret": "2026-12-22T11:38:13.854Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -4434,6 +4434,78 @@
    "loeb": 6,
    "hestId": 649346,
    "hest": "Moses Di Quattro (SE)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 656355,
+   "hest": "Malibu",
+   "kusk": "Ruben Kristensen"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 654328,
+   "hest": "Leonora By Hans",
+   "kusk": "Ruben Kristensen"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 651874,
+   "hest": "Klinton",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 10,
+   "hestId": 657587,
+   "hest": "Daniel Hazelaar (DE)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 11,
+   "hestId": 660179,
+   "hest": "Grantorino Font (IT)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 3,
+   "hestId": 649572,
+   "hest": "J J",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 656366,
+   "hest": "Mikado",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 5,
+   "hestId": 653365,
+   "hest": "Lucky Love",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 648945,
+   "hest": "Ibrahim",
    "kusk": "Jeppe Juel"
   }
  ]
