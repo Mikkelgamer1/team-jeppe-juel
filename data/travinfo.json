@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T11:28:59.424Z",
+ "opdateret": "2026-12-25T11:31:28.103Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,7 +9,7 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 252,
+   "starter": 253,
    "sejre": 37,
    "toer": 35,
    "treer": 31,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 544,
+   "starter": 546,
    "sejre": 79,
    "toer": 79,
    "treer": 78,
-   "procent": 15,
-   "praemier": 2756673
+   "procent": 14,
+   "praemier": 2758173
   },
   {
    "aar": 2025,
@@ -356,7 +356,7 @@
    "foedt": "2019-05-19",
    "far": "S J's Caviar (US)",
    "mor": "Imagina November (IT)",
-   "starter": 73,
+   "starter": 74,
    "placeringer": "12-8-11",
    "praemier": 333735,
    "rekord": "14,0m 15,4l 12,3ak *13,2am *17,8al"
@@ -454,6 +454,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838759-649346",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 649346,
+   "hest": "Moses Di Quattro (SE)",
+   "placering": "0",
+   "tid": "16,9a",
+   "distance": 2060,
+   "praemie": 0
+  },
   {
    "id": "838754-659082",
    "dato": "2026-12-24",
@@ -4440,14 +4452,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 6,
-   "hestId": 649346,
-   "hest": "Moses Di Quattro (SE)",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2026-12-29",
    "bane": "Ål",
