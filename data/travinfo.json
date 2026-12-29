@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-28T13:07:37.184Z",
+ "opdateret": "2026-12-29T12:33:55.185Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -4522,6 +4522,14 @@
    "loeb": 6,
    "hestId": 648945,
    "hest": "Ibrahim",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2027-01-04",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 656484,
+   "hest": "Messi Hill",
    "kusk": "Jeppe Juel"
   }
  ]
