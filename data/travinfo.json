@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T11:53:29.378Z",
+ "opdateret": "2026-12-31T12:20:23.023Z",
  "traener": {
   "foedt": 1975,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 258,
+   "starter": 262,
    "sejre": 37,
    "toer": 36,
-   "treer": 32,
+   "treer": 33,
    "procent": 14,
-   "praemier": 1813717
+   "praemier": 1821717
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 554,
+   "starter": 560,
    "sejre": 80,
-   "toer": 81,
-   "treer": 79,
+   "toer": 82,
+   "treer": 80,
    "procent": 14,
-   "praemier": 2823173
+   "praemier": 2836173
   },
   {
    "aar": 2025,
@@ -174,9 +174,9 @@
    "foedt": "2020-04-15",
    "far": "Raja Mirchi (SE)",
    "mor": "Sidney",
-   "starter": 59,
+   "starter": 60,
    "placeringer": "6-13-7",
-   "praemier": 317553,
+   "praemier": 319803,
    "rekord": "16,9k 14,0m 22,2l 13,3ak 12,9am"
   },
   {
@@ -200,10 +200,10 @@
    "foedt": "2020-06-28",
    "far": "Orlando Vici (FR)",
    "mor": "Treasure Island (SE)",
-   "starter": 45,
-   "placeringer": "3-9-7",
-   "praemier": 391800,
-   "rekord": "*14,4m 16,0l 14,5ak 13,5am 14,8al"
+   "starter": 46,
+   "placeringer": "3-9-8",
+   "praemier": 395300,
+   "rekord": "17,0k *14,4m 16,0l 14,5ak 13,5am 14,8al"
   },
   {
    "id": 651874,
@@ -252,7 +252,7 @@
    "foedt": "2022-05-18",
    "far": "Ens Snapshot (US)",
    "mor": "Flash Of Love",
-   "starter": 22,
+   "starter": 23,
    "placeringer": "4-0-5",
    "praemier": 136825,
    "rekord": "*16,2ak 13,8am 14,0al"
@@ -291,10 +291,10 @@
    "foedt": "2023-04-11",
    "far": "Great Challenger (US)",
    "mor": "Shine Bright (DE)",
-   "starter": 5,
+   "starter": 6,
    "placeringer": "0-2-1",
-   "praemier": 19250,
-   "rekord": "17,2ak 17,9am"
+   "praemier": 21500,
+   "rekord": "17,0ak 17,9am"
   },
   {
    "id": 656688,
@@ -428,6 +428,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838839-648945",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 648945,
+   "hest": "Ibrahim",
+   "placering": "4",
+   "tid": "15,6a",
+   "distance": 1800,
+   "praemie": 2250
+  },
+  {
+   "id": "838838-653365",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 5,
+   "hestId": 653365,
+   "hest": "Lucky Love",
+   "placering": "0",
+   "tid": "16,3a",
+   "distance": 1800,
+   "praemie": 0
+  },
+  {
+   "id": "838834-656366",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 656366,
+   "hest": "Mikado",
+   "placering": "4",
+   "tid": "17,0a",
+   "distance": 1800,
+   "praemie": 2250
+  },
+  {
+   "id": "838842-649572",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 3,
+   "hestId": 649572,
+   "hest": "J J",
+   "placering": "3",
+   "tid": "17,0",
+   "distance": 1820,
+   "praemie": 3500
+  },
   {
    "id": "838833-660179",
    "dato": "2026-12-29",
@@ -4486,38 +4534,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 3,
-   "hestId": 649572,
-   "hest": "J J",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 656366,
-   "hest": "Mikado",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 5,
-   "hestId": 653365,
-   "hest": "Lucky Love",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 6,
-   "hestId": 648945,
-   "hest": "Ibrahim",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2027-01-04",
    "bane": "Sk",
